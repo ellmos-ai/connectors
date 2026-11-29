@@ -16,6 +16,11 @@
   "surfaces": [
     "library"
   ],
+  "ui": {
+    "surfaces": [
+      "/connectors"
+    ]
+  },
   "state": {
     "ownership": "external",
     "location": "user-home"
