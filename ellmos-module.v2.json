@@ -2,6 +2,8 @@
   "schema": "ellmos.module.v2",
   "id": "connectors",
   "display_name": "connectors",
+  "description": "Standalone messaging connectors for AI agents with no mandatory dependencies: Telegram, Discord, Signal, WhatsApp, Home Assistant, webhooks, Slack and macOS iMessage.",
+  "description_i18n": {"de": "Eigenständige Nachrichtenanbindungen für KI-Agenten ohne Pflicht-Abhängigkeiten: Telegram, Discord, Signal, WhatsApp, Home Assistant, Webhooks, Slack und iMessage unter macOS.", "en": "Standalone messaging connectors for AI agents with no mandatory dependencies: Telegram, Discord, Signal, WhatsApp, Home Assistant, webhooks, Slack and macOS iMessage."},
   "category": "connectors",
   "kind": "library",
   "status": "active",
